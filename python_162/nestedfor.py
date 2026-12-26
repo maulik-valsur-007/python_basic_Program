@@ -1,0 +1,8 @@
+for i in range(3):
+    for j in range(4):
+        print('i=',i,'\t','j=',j)
+
+for i in range(1,11):
+    for j in range(1,i+1):
+        print('*',end='')
+    print()
